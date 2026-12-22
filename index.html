@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manav Jivani | Portfolio</title>
+<meta name="description" content="Portfolio of Manav Jivani: coding projects, skills and contact details.">
+<!-- HOW TO EDIT: replace every piece of text inside [square brackets] with your own details. -->
+<style>
+  :root {
+    --bg: #f4f7f5; --card: #ffffff; --text: #17251f; --muted: #53645c;
+    --line: #d3ddd7; --accent: #0b6b4b; --on-accent: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101815; --card: #18231e; --text: #e8f0ec; --muted: #a3b5ac;
+      --line: #2c3b34; --accent: #6fd6ab; --on-accent: #0c1f17;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap {
+    display: flex; flex-wrap: wrap; gap: 8px 24px;
+    padding-top: 16px; padding-bottom: 16px;
+  }
+  nav a { color: var(--text); text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  nav .name { font-weight: 700; margin-right: auto; }
+  header { padding: 88px 0 72px; }
+  h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.05; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .role { font-size: 1.35rem; color: var(--accent); font-weight: 600; margin: 0 0 12px; }
+  .intro { max-width: 58ch; color: var(--muted); margin: 0 0 28px; }
+  .button {
+    display: inline-block; padding: 11px 20px; margin: 0 8px 8px 0; border-radius: 6px;
+    border: 1px solid var(--accent); text-decoration: none; font-weight: 600;
+  }
+  .button.main { background: var(--accent); color: var(--on-accent); }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 24px; }
+  h3 { margin: 0 0 8px; font-size: 1.2rem; }
+  p { margin: 0 0 14px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
+  .skills li { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 7px 14px; }
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 24px; }
+  .tech { color: var(--muted); font-size: 0.93rem; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); }
+  @media (max-width: 600px) { header { padding: 56px 0 48px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="name" href="#top">Manav Jivani</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="top">
+  <header>
+    <div class="wrap">
+      <h1>Manav Jivani</h1>
+      <p class="role">[Your role, e.g. Frontend Developer]</p>
+      <p class="intro">[One or two lines: what you build and who it helps.]</p>
+      <a class="button main" href="#projects">View projects</a>
+      <a class="button" href="https://github.com/ManavJivani">GitHub</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p class="intro">[Write 3 or 4 sentences: your background, what you are learning or working on, and the kind of work you want.]</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <!-- Copy a <li> line to add another skill -->
+      <ul class="skills">
+        <li>[Skill 1]</li>
+        <li>[Skill 2]</li>
+        <li>[Skill 3]</li>
+        <li>[Skill 4]</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+
+        <!-- Copy one whole <article> block to add another project -->
+        <article class="project">
+          <h3>[Project 1 name]</h3>
+          <p>[What it does and the problem it solves.]</p>
+          <p class="tech">Built with: [tools used]</p>
+          <!-- Replace the link below with the project's own link -->
+          <a href="https://github.com/ManavJivani">View code</a>
+        </article>
+
+        <article class="project">
+          <h3>[Project 2 name]</h3>
+          <p>[What it does and the problem it solves.]</p>
+          <p class="tech">Built with: [tools used]</p>
+          <a href="https://github.com/ManavJivani">View code</a>
+        </article>
+
+        <article class="project">
+          <h3>[Project 3 name]</h3>
+          <p>[What it does and the problem it solves.]</p>
+          <p class="tech">Built with: [tools used]</p>
+          <a href="https://github.com/ManavJivani">View code</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Email: [your email address]</p>
+      <p>LinkedIn: [your LinkedIn link]</p>
+      <p>GitHub: <a href="https://github.com/ManavJivani">github.com/ManavJivani</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Manav Jivani</div>
+</footer>
+
+</body>
+</html>
