@@ -3,9 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manav Jivani | Portfolio</title>
-<meta name="description" content="Portfolio of Manav Jivani: coding projects, skills and contact details.">
-<!-- HOW TO EDIT: replace every piece of text inside [square brackets] with your own details. -->
+<title>Manav Jivani | Digital Marketer</title>
+<meta name="description" content="Portfolio of Manav Jivani: SEO, social media, website content and performance reporting.">
 <style>
   :root {
     --bg: #f4f7f5; --card: #ffffff; --text: #17251f; --muted: #53645c;
@@ -52,8 +51,13 @@
   .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
   .project { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 24px; }
   .tech { color: var(--muted); font-size: 0.93rem; }
+  .rows { border-top: 1px solid var(--line); }
+  .row { display: grid; grid-template-columns: 240px 1fr; gap: 6px 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .row p { margin: 0; color: var(--muted); max-width: 60ch; }
+  .project ul { margin: 0; padding-left: 20px; }
+  .project li { margin-bottom: 6px; }
   footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); }
-  @media (max-width: 600px) { header { padding: 56px 0 48px; } }
+  @media (max-width: 600px) { header { padding: 56px 0 48px; } .row { grid-template-columns: 1fr; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
@@ -63,8 +67,8 @@
   <div class="wrap">
     <a class="name" href="#top">Manav Jivani</a>
     <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
+    <a href="#services">What I do</a>
+    <a href="#work">Work</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -73,61 +77,56 @@
   <header>
     <div class="wrap">
       <h1>Manav Jivani</h1>
-      <p class="role">[Your role, e.g. Frontend Developer]</p>
-      <p class="intro">[One or two lines: what you build and who it helps.]</p>
-      <a class="button main" href="#projects">View projects</a>
-      <a class="button" href="https://github.com/ManavJivani">GitHub</a>
+      <p class="role">Digital Marketer</p>
+      <p class="intro">I work on SEO, social media and website content for technology and software brands, and report every month on how they perform.</p>
+      <a class="button main" href="#work">See my work</a>
+      <a class="button" href="#contact">Contact me</a>
     </div>
   </header>
 
   <section id="about">
     <div class="wrap">
       <h2>About me</h2>
-      <p class="intro">[Write 3 or 4 sentences: your background, what you are learning or working on, and the kind of work you want.]</p>
+      <p class="intro">I work in digital marketing at Instacloud Solutions, where the services include Power BI, Power Apps, Dynamics 365, SharePoint, Azure and AI automation. My work is to explain technical services in clear language and help the right people find them through search and social media.</p>
     </div>
   </section>
 
-  <section id="skills">
+  <section id="services">
     <div class="wrap">
-      <h2>Skills</h2>
-      <!-- Copy a <li> line to add another skill -->
-      <ul class="skills">
-        <li>[Skill 1]</li>
-        <li>[Skill 2]</li>
-        <li>[Skill 3]</li>
-        <li>[Skill 4]</li>
-      </ul>
+      <h2>What I do</h2>
+      <div class="rows">
+        <div class="row"><h3>SEO</h3><p>Organising target keywords by service and using them in website pages and case studies.</p></div>
+        <div class="row"><h3>Social media</h3><p>Posts for LinkedIn and Instagram, including short video reels.</p></div>
+        <div class="row"><h3>Website content</h3><p>Service pages and case studies written for business readers.</p></div>
+        <div class="row"><h3>Performance reporting</h3><p>Monthly reports on social media, website traffic and Google Search Console.</p></div>
+      </div>
     </div>
   </section>
 
-  <section id="projects">
+  <section id="work">
     <div class="wrap">
-      <h2>Projects</h2>
+      <h2>Work</h2>
       <div class="projects">
-
-        <!-- Copy one whole <article> block to add another project -->
+        <!-- To add a result, copy a <li> line, for example: <li>Your real result here</li> -->
         <article class="project">
-          <h3>[Project 1 name]</h3>
-          <p>[What it does and the problem it solves.]</p>
-          <p class="tech">Built with: [tools used]</p>
-          <!-- Replace the link below with the project's own link -->
-          <a href="https://github.com/ManavJivani">View code</a>
+          <h3>Instacloud Solutions</h3>
+          <p class="tech">Microsoft and AI services</p>
+          <ul>
+            <li>Target keywords organised across six service areas</li>
+            <li>Website and case study content</li>
+            <li>LinkedIn and Instagram content</li>
+            <li>Monthly social media and website reports</li>
+          </ul>
         </article>
-
         <article class="project">
-          <h3>[Project 2 name]</h3>
-          <p>[What it does and the problem it solves.]</p>
-          <p class="tech">Built with: [tools used]</p>
-          <a href="https://github.com/ManavJivani">View code</a>
+          <h3>Instapagar</h3>
+          <p class="tech">HR and payroll software</p>
+          <ul>
+            <li>Instagram page launch</li>
+            <li>Reels presented on camera</li>
+            <li>Sales and marketing planning</li>
+          </ul>
         </article>
-
-        <article class="project">
-          <h3>[Project 3 name]</h3>
-          <p>[What it does and the problem it solves.]</p>
-          <p class="tech">Built with: [tools used]</p>
-          <a href="https://github.com/ManavJivani">View code</a>
-        </article>
-
       </div>
     </div>
   </section>
@@ -135,15 +134,18 @@
   <section id="contact">
     <div class="wrap">
       <h2>Contact</h2>
-      <p>Email: [your email address]</p>
-      <p>LinkedIn: [your LinkedIn link]</p>
+      <p class="intro">Have a project or role in mind? Get in touch.</p>
+      <!-- Add your email and LinkedIn, then delete the arrows around these two lines:
+      <p>Email: <a href="mailto:YOUR-EMAIL">YOUR-EMAIL</a></p>
+      <p>LinkedIn: <a href="YOUR-LINKEDIN-URL">Manav Jivani</a></p>
+      -->
       <p>GitHub: <a href="https://github.com/ManavJivani">github.com/ManavJivani</a></p>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Manav Jivani</div>
+  <div class="wrap">Manav Jivani, Digital Marketer</div>
 </footer>
 
 </body>
